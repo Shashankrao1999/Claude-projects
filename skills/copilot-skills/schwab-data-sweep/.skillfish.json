@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "schwab-data-sweep",
+  "owner": "jkoelker",
+  "repo": "zephyr",
+  "path": "skills/schwab-data-sweep",
+  "branch": "main",
+  "sha": "a9e73cd9b8f098399d413e9cff6a91d94d85abc2",
+  "source": "manual"
+}

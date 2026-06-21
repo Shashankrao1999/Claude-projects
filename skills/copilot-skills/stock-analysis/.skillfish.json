@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "stock-analysis",
+  "owner": "devopsaiguru123",
+  "repo": "claude-skills",
+  "path": "stock-analysis/skills/stock-analysis",
+  "branch": "main",
+  "sha": "a1e06f726244ea4f205e599f2b1dfa84a792b214",
+  "source": "manual"
+}

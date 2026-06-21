@@ -1,0 +1,6 @@
+*.env
+*credentials*
+*token*
+*.pyc
+__pycache__/
+.DS_Store
